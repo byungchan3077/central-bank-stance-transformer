@@ -157,4 +157,4 @@
 - Shah, A., et al. (2025). *Words That Unite the World: A Unified Framework for Deciphering Central Bank Communications Globally.* (데이터셋, 벤치마크)
 - Shah, A., Paturi, S., & Chava, S. (2023). *Trillion Dollar Words: A New Financial Dataset, Task & Market Analysis.* ACL 2023.
 - Devlin et al. (2019) BERT · Liu et al. (2019) RoBERTa · Yang et al. (2020) FinBERT
-- 이 프로젝트는 Claude(Anthropic)의 도움을 받아 진행했습니다. 데이터셋 선택, 연구 질문, 실험 설계는 대화를 통해 함께 정했고, 코드와 문서 초안 작성에 AI를 활용했으며, 실행과 결과 검토는 직접 했습니다.
+- 이 프로젝트는 Claude의 도움을 받아 진행했습니다. 데이터셋 선택, 연구 질문, 실험 설계는 대화를 통해 함께 정했고, 코드와 문서 초안 작성에 AI를 활용했으며, 실행과 결과 검토는 직접 했습니다.
